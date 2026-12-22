@@ -1,0 +1,61 @@
+# Entorno y credenciales
+.env
+.env.*
+*.env
+!**/.env.example
+
+# Configuración privada OpenClaw
+openclaw.json
+!openclaw.json.example
+
+# Claves y secretos
+*.pem
+*.key
+*.cert
+*.crt
+*.secret
+id_rsa*
+id_ed25519*
+
+# Archivos comprimidos exportados
+*.tar.gz
+*.tgz
+*.zip
+
+# Backups
+*~
+*.bak
+*.swp
+*.swo
+*.orig
+
+# Temporales del sistema
+tmp/
+/tmp/
+
+# Caches Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Directorios de evidencias (requiere autorización expresa)
+evidencias/
+!evidencias/README.md
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# SO
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
